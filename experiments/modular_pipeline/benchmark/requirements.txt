@@ -1,0 +1,3 @@
+# Install PaddlePaddle separately for the chosen CPU/CUDA platform; see README.md.
+huggingface_hub>=0.30
+paddleocr[doc-parser]==3.8.0
